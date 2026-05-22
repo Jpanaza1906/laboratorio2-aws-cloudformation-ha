@@ -23,7 +23,7 @@
 
 ## URL del repositorio
 
-- Pendiente de completar despues de publicar en GitHub.
+- `https://github.com/Jpanaza1906/laboratorio2-aws-cloudformation-ha`
 
 ## Resultado de la verificacion
 

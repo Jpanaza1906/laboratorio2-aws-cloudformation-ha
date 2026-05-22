@@ -48,7 +48,7 @@ Aunque la guia menciona `t2.micro`, AWS rechazo ese tipo en esta cuenta/región 
 
 ## Codigo en GitHub
 
-Se completara luego de publicar el repositorio.
+- `https://github.com/Jpanaza1906/laboratorio2-aws-cloudformation-ha`
 
 ## Resultado de la validacion
 
