@@ -2,7 +2,7 @@
 set -euo pipefail
 
 STACK_NAME="${1:-InfraAltaDispClase}"
-REGION="${AWS_REGION:-us-east-1}"
+REGION="${AWS_REGION:-us-east-2}"
 
 LB_DNS="$(aws cloudformation describe-stacks \
   --region "${REGION}" \

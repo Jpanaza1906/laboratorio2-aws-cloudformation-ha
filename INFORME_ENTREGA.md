@@ -5,8 +5,9 @@
 - Curso: Analisis y Diseno de Arquitecturas de Sistemas
 - Laboratorio: Infraestructura en Alta Disponibilidad con NGINX usando AWS CloudFormation
 - Stack: `InfraAltaDispClase`
-- Region: `us-east-1`
+- Region: `us-east-2`
 - KeyPair: `LlavesAWSMag`
+- Tipo de instancia usado: `t3.micro`
 
 ## Evidencias requeridas
 
@@ -18,11 +19,20 @@
 
 ## DNS del Load Balancer
 
-- Pendiente de completar despues del despliegue.
+- `InfraA-Appli-DztJAJncl1mc-90038907.us-east-2.elb.amazonaws.com`
 
 ## URL del repositorio
 
 - Pendiente de completar despues de publicar en GitHub.
+
+## Resultado de la verificacion
+
+- Pila desplegada en estado `CREATE_COMPLETE`.
+- Instancias activas:
+  - `i-0cda27ece7dec644d` en `us-east-2a`
+  - `i-0cdc63e829d31474e` en `us-east-2b`
+- Respuesta del Load Balancer: `HTTP/1.1 200 OK`
+- Prueba de alta disponibilidad completada satisfactoriamente al detener una instancia y mantener el sitio accesible.
 
 ## Comentario breve: que aprendi
 

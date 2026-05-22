@@ -4,7 +4,7 @@ Este repositorio contiene una plantilla de AWS CloudFormation que despliega una 
 
 - 1 VPC
 - 2 subredes publicas en distintas zonas de disponibilidad
-- 2 instancias EC2 `t2.micro`
+- 2 instancias EC2 `t3.micro`
 - NGINX instalado automaticamente con `UserData`
 - 1 Application Load Balancer publico
 - Security Groups y ruteo basico
@@ -17,7 +17,7 @@ Este repositorio contiene una plantilla de AWS CloudFormation que despliega una 
 
 - Nombre de la pila: `InfraAltaDispClase`
 - KeyPair: `LlavesAWSMag`
-- Region AWS CLI configurada: `us-east-1`
+- Region AWS CLI configurada: `us-east-2`
 
 ## Verificacion esperada
 
@@ -26,6 +26,10 @@ Este repositorio contiene una plantilla de AWS CloudFormation que despliega una 
 3. Ambas instancias deben estar en zonas de disponibilidad distintas.
 4. El DNS del Load Balancer debe responder por HTTP.
 5. Si una instancia se detiene, el balanceador debe seguir respondiendo con la otra.
+
+## Nota sobre el tipo de instancia
+
+Aunque la guia menciona `t2.micro`, AWS rechazo ese tipo en esta cuenta/región como no elegible para Free Tier. Por eso la plantilla usa `t3.micro`, que si aparece como elegible en `us-east-2`.
 
 ## Capturas que debes tomar
 
@@ -40,11 +44,18 @@ Este repositorio contiene una plantilla de AWS CloudFormation que despliega una 
 
 ## DNS del Load Balancer
 
-Se completara luego del despliegue.
+- `InfraA-Appli-DztJAJncl1mc-90038907.us-east-2.elb.amazonaws.com`
 
 ## Codigo en GitHub
 
 Se completara luego de publicar el repositorio.
+
+## Resultado de la validacion
+
+- La pila `InfraAltaDispClase` fue desplegada correctamente en `us-east-2`.
+- Las instancias `Lab2-Nginx-A` y `Lab2-Nginx-B` quedaron activas en `us-east-2a` y `us-east-2b`.
+- El Load Balancer respondio `HTTP/1.1 200 OK`.
+- La prueba de alta disponibilidad fue exitosa al detener temporalmente una instancia y mantener respuesta valida desde el ALB.
 
 ## Comentario breve: que aprendi
 

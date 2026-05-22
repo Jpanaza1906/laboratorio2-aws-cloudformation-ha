@@ -4,7 +4,7 @@ set -euo pipefail
 STACK_NAME="${1:-InfraAltaDispClase}"
 KEY_NAME="${2:-LlavesAWSMag}"
 TEMPLATE_FILE="${3:-infra-alta-disponibilidad.yaml}"
-REGION="${AWS_REGION:-us-east-1}"
+REGION="${AWS_REGION:-us-east-2}"
 
 if ! command -v aws >/dev/null 2>&1; then
   echo "aws CLI no esta instalado." >&2
